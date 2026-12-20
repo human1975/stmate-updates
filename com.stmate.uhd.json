@@ -1,6 +1,6 @@
 {
     "release_notes":  "StMate 5.3.8: Chinese AOSP TV box support + automatic 5-digit Pair Code handoff.",
-    "apk_url":  "https://github.com/human1975/stmate-updates/releases/latest/download/StMate-4K.apk",
+    "apk_url":  "https://github.com/human1975/stmate-updates/releases/download/v1000005358/StMate-4K.apk",
     "package_name":  "com.stmate.uhd",
     "schema":  1,
     "min_sdk":  23,
